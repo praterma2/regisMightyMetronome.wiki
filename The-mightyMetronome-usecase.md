@@ -20,5 +20,6 @@ _Admin_
 4. Logout
 5. Delete user
 
+![](https://drive.google.com/open?id=1ar2WPybYoe_iaXaMPq0UWpZPl8G84MVg83qQkaiVDJQ)
 
 	
